@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Muhammad Danial</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f5f8;
+    padding:30px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:320px 1fr;
+    background:#fff;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.left{
+    background:#1e3a5f;
+    color:white;
+    padding:30px;
+}
+
+.left img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    margin:auto;
+    border:5px solid white;
+}
+
+.left h2{
+    text-align:center;
+    margin-top:20px;
+}
+
+.job{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.left h3{
+    margin:20px 0 10px;
+}
+
+.left p{
+    margin:8px 0;
+}
+
+hr{
+    margin:20px 0;
+}
+
+.skill{
+    margin-bottom:15px;
+}
+
+.bar{
+    width:100%;
+    height:10px;
+    background:#4b6485;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:5px;
+}
+
+.fill{
+    width:0;
+    height:100%;
+    background:#00d084;
+    transition:2s;
+}
+
+.right{
+    padding:35px;
+}
+
+section{
+    margin-bottom:30px;
+}
+
+.right h2{
+    color:#1e3a5f;
+    margin-bottom:10px;
+}
+
+.card{
+    background:#f8f9fa;
+    padding:15px;
+    border-left:5px solid #1e3a5f;
+    margin-top:15px;
+    border-radius:5px;
+}
+
+.card h3{
+    margin-bottom:5px;
+}
+
+.card small{
+    color:gray;
+}
+
+.card ul{
+    margin-left:20px;
+    margin-top:10px;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    background:#1e3a5f;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#0b5ed7;
+}
+
+@media(max-width:768px){
+
+.container{
+    grid-template-columns:1fr;
+}
+
+.left{
+    text-align:center;
+}
+
+}
+    </style>
+    <script>
+        // Animasi Skill
+
+const bars = document.querySelectorAll(".fill");
+
+window.onload = () => {
+
+    bars.forEach(bar => {
+        bar.style.width = bar.dataset.width;
+    });
+
+};
+
+// Tombol Print
+
+document.getElementById("printBtn").addEventListener("click", function(){
+
+    window.print();
+
+});
+    </script>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left">
+        <img src="danial.jpeg" alt="Foto Profil">
+
+        <h2>MUHAMMAD DANIAL</h2>
+        <p class="job">Mahasiswa Informatika</p>
+
+        <hr>
+
+        <h3>Kontak</h3>
+        <p>📧 danialkasep885@gmail.com</p>
+        <p>📱 085711841956</p>
+        <p>📍 Jawa Barat, Indonesia</p>
+
+        <hr>
+
+        <h3>Skill</h3>
+
+        <div class="skill">
+            <span>HTML</span>
+            <div class="bar">
+                <div class="fill" data-width="90%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>CSS</span>
+            <div class="bar">
+                <div class="fill" data-width="85%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>JavaScript</span>
+            <div class="bar">
+                <div class="fill" data-width="75%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>Laravel</span>
+            <div class="bar">
+                <div class="fill" data-width="70%"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="right">
+
+        <section>
+            <h2>Tentang Saya</h2>
+            <p>
+                Saya merupakan mahasiswa yang memiliki minat di bidang
+                Web Development. Saya senang mempelajari teknologi baru,
+                bekerja dalam tim, serta mampu menyelesaikan pekerjaan
+                dengan baik dan bertanggung jawab.
+            </p>
+        </section>
+
+        <section>
+            <h2>Pendidikan</h2>
+
+            <div class="card">
+                <h3>Universitas Bina Sarana Informatika</h3>
+                <small>2024 - Sekarang</small>
+                <p>S1 Teknik Informatika</p>
+            </div>
+
+        </section>
+
+        <section>
+            <h2>Pengalaman</h2>
+
+            <div class="card">
+                <h3>KPPS</h3>
+                <small>2024</small>
+
+                <ul>
+                    <li>Melayani proses pemungutan suara.</li>
+                    <li>Menyiapkan perlengkapan TPS.</li>
+                    <li>Bekerja sama dalam tim.</li>
+                    <li>Menjaga ketertiban proses pemilu.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <section>
+            <h2>Proyek</h2>
+
+            <div class="card">
+                <h3>Sistem Informasi Perpustakaan</h3>
+                <p>Membangun website perpustakaan menggunakan HTML, CSS, JavaScript dan Laravel.</p>
+            </div>
+
+            <div class="card">
+                <h3>E-Commerce Elektronik</h3>
+                <p>Membuat website penjualan elektronik berbasis Laravel dan MySQL.</p>
+            </div>
+
+        </section>
+
+        <button id="printBtn">🖨 Cetak CV</button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
